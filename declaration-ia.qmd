@@ -3,16 +3,33 @@ title: "Déclaration IA"
 embed-resources: true
 ---
 
-Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.
+## Usage significatif : rédaction des textes du site
 
-Pour chaque usage significatif:
+**Outil utilisé :** Claude (Anthropic), assistant d'IA générative. Conversation tenue en décembre 2026.
 
-- outil utilisé;
-- tâche demandée;
-- éléments conservés;
-- vérifications effectuées;
-- modifications apportées.
+**Tâche demandée :** Je lui ai fourni le format du site et je lui ai demandé de :
 
-Si aucun usage significatif n’a influencé le site, écrire:
+- résumer la production de chaque semaine à partir de mes scripts ;
+- me conseiller sur la confidentialité (dépôt privé, liens, extraits de code, figures du projet d'équipe) ;
+- m'expliquer comment insérer des images dans un `.qmd`, et proposer les légendes et textes alternatifs de deux figures.
+-J'ai utilisé l'IA tout au long de la session pour comprendre les énoncés, vérifier mes réponses et comprendre mes erreurs. J'ai exécuté mes codes dans R et comparé mes résultats à ceux du cours.
 
-> Aucun usage significatif de l’IA générative n’a influencé le site remis.
+
+**Éléments conservés :** La structure des résunés, l'insertion des images dans la production.
+
+**Vérifications effectuées :**
+
+- L'IA n'a pas exécuté mon code. Ses résumés reposent sur la lecture de mes scripts, pas sur leurs résultats. **[J'ai relu chaque résumé en le comparant à mon script et à ce que j'ai réellement fait.]**
+- Les résultats statistiques du projet d'équipe (valeurs-p, AIC, BIC, etc.) viennent de notre rapport. **[Je les ai comparés à notre rapport.]**
+- **[J'ai testé les images, les liens et le rendu sur le site publié.]**
+- **[J'ai corrigé ou retiré les passages que je ne pouvais pas confirmer (résultats de `all.equal()` et de `test_file`, numéros de semaines, chemins des fichiers).]**
+
+**Modifications apportées :** **[J'ai fait modifié un. peu les rsumé en ajoutant ce que je trouvais important et retirer ce qui l'était moins]**
+
+## Ce qui n'a pas été fait par l'IA
+Ma présentation.
+
+## Responsabilité
+
+Je suis responsable du contenu publié. L'IA a servi d'aide à la rédaction et à la relecture : les choix de contenu, les figures retenues et les affirmations sur mon travail ont été validés par moi.
+
