@@ -1,6 +1,5 @@
 ---
 title: "Réalisations"
-embed-resources: true
 ---
 
 ## Réalisation 1: trace du portfolio

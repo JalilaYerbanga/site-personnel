@@ -4,13 +4,13 @@ title: "Déclaration IA"
 
 ## Usage significatif : rédaction des textes du site
 
-**Outil utilisé :** Claude (Anthropic), assistant d'IA générative. Conversation tenue en décembre 2026.
+**Outil utilisé :** Claude (Anthropic) et ChatCPT (OpenAI), assistant d'IA générative. Conversations tenues en décembre 2026.
 
 **Tâche demandée :** Je lui ai fourni le format du site et je lui ai demandé de :
 
-- résumer la production de chaque semaine à partir de mes scripts ;
-- me conseiller sur la confidentialité (dépôt privé, liens, extraits de code, figures du projet d'équipe) ;
-- m'expliquer comment insérer des images dans un `.qmd`, et proposer les légendes et textes alternatifs de deux figures.
+- Résumer la production de chaque semaine à partir de mes scripts ;
+- Me conseiller sur la confidentialité (dépôt privé, liens, extraits de code, figures du projet d'équipe) ;
+- M'expliquer comment insérer des images dans un `.qmd`, et proposer les légendes et textes alternatifs de deux figures.
 - J'ai utilisé l'IA tout au long de la session pour comprendre les énoncés, vérifier mes réponses et comprendre mes erreurs. J'ai exécuté mes codes dans R et comparé mes résultats à ceux du cours.
 
 
