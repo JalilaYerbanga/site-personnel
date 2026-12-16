@@ -16,4 +16,4 @@ Je suis Jalila Prestley Yerbanga, étudiante au baccalauréat intégré en écon
 ## Liens
 
 - GitHub: <https://github.com/JalilaYerbanga>
-- Site publié: <https://JalilaYerbanga/site-personnel/>
+- Site publié: <https://jalilayerbanga.github.io/site-personnel/>
