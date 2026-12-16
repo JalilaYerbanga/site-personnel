@@ -1,10 +1,11 @@
 ---
 title: "Déclaration IA"
+embed-resources: true
 ---
 
 ## Usage significatif : rédaction des textes du site
 
-**Outil utilisé :** Claude (Anthropic) et ChatCPT (OpenAI), assistant d'IA générative. Conversations tenues en décembre 2026.
+**Outil utilisé :** Claude (Anthropic) et ChatGPT (OpenAI), assistant d'IA générative. Conversations tenues en décembre 2026.
 
 **Tâche demandée :** Je lui ai fourni le format du site et je lui ai demandé de :
 
@@ -22,11 +23,12 @@ title: "Déclaration IA"
 - Les résultats statistiques du projet d'équipe (valeurs-p, AIC, BIC, etc.) viennent de notre rapport. Je les ai comparés à notre rapport.
 - J'ai testé les images, les liens et le rendu sur le site publié.
 - J'ai corrigé ou retiré les passages que je ne pouvais pas confirmer (résultats de `all.equal()` et de `test_file`, numéros de semaines, chemins des fichiers).
+- J'ai fais des corrections linguistiques avec l'IA.
 
-**Modifications apportées :** J'ai modifié un peu les resumés proposés par Claude, en ajoutant ce que je trouvais important et retirer ce qui l'était moins.
+**Modifications apportées :** J'ai modifié un peu les résumés proposés par Claude, en ajoutant ce que je trouvais important et retirer ce qui l'était moins.
 
 ## Ce qui n'a pas été fait par l'IA
-Ma présentation qui décrit ce que j'étudie à l'université et mon parcours.
+Ma présentation qui décrit ce que j'étudie à l'université et mon parcours, l'IA a juste servi à corriger les fautes.
 
 ## Responsabilité
 
