@@ -40,7 +40,7 @@ Consignes : https://aureliennicosiaulaval.github.io/programmation-pour-la-scienc
 
 Liens importants
 
-L'adresse du site: <https://jalilayerbanga.github.io/site-personnel/>
-Dépôt source: <https://github.com/JalilaYerbanga/site-personnel>
-Réalisation 1: <https://github.com/STT-4230-6230/portfolio-stt4230-jpyer1>
-Réalisation 2: <https://github.com/STT-4230-6230/projet-stt4230-6230-a2026-equipe-02>
+- L'adresse du site: <https://jalilayerbanga.github.io/site-personnel/>
+- Dépôt source: <https://github.com/JalilaYerbanga/site-personnel>
+- Réalisation 1: <https://github.com/STT-4230-6230/portfolio-stt4230-jpyer1>
+- Réalisation 2: <https://github.com/STT-4230-6230/projet-stt4230-6230-a2026-equipe-02>
