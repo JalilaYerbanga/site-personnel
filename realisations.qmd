@@ -5,7 +5,7 @@ embed-resources: true
 
 ## Réalisation 1: trace du portfolio
 
-Contexte: Les exercices réalisés en cours ont été documentés chaque semaine dans le portfolio, un README est produit également avec les mêmes rubriques (ressource utilisée, travail réalisé, fichiers produits, vérification, difficulté et prochaine étape). Cette réalisation présente 10 traces : la semaine 1 (1er jour d'identification du portfolio),nsemaine 2 (introduction à R de base), semaine 3 (calculs mathématiques et statistiques en R), semaine 4 (prétraitement des données), semaine 6 (graphiques, bonnes pratiques et rapports reproductibles), semaine 7 (bonnes pratiques et rapport reproductible avec Quarto), semaine 9 (structures de contrôle et fonctions), semaine 10 (fonctions, tests, exceptions et débogage), semaine 11 (programmation orientée objet), et semaine 12 (mesure, optimisation et métaprogrammation). Les semaines 5 et 8 étaient des semaines d'examen, sans exercices : elles n'ont donc pas de trace dans le portfolio.
+Contexte: Les exercices réalisés en cours ont été documentés chaque semaine dans le portfolio, un README est produit également avec les mêmes rubriques (ressource utilisée, travail réalisé, fichiers produits, vérification, difficulté et prochaine étape). Cette réalisation présente 10 traces : la semaine 1 (1er jour d'identification du portfolio), semaine 2 (introduction à R de base), semaine 3 (calculs mathématiques et statistiques en R), semaine 4 (prétraitement des données), semaine 6 (graphiques, bonnes pratiques et rapports reproductibles), semaine 7 (bonnes pratiques et rapport reproductible avec Quarto), semaine 9 (structures de contrôle et fonctions), semaine 10 (fonctions, tests, exceptions et débogage), semaine 11 (programmation orientée objet), et semaine 12 (mesure, optimisation et métaprogrammation). Les semaines 5 et 8 étaient des semaines d'examen, sans exercices : elles n'ont donc pas de trace dans le portfolio.
 
 Production:
 
@@ -23,7 +23,7 @@ Production:
 
 - Semaine 10 : un script R (Exercice semaine 10.R) qui porte sur les classes S3, les objets S4 et les tests : création d'une classe compte_impair avec une méthode d'affichage (print) et une méthode summary, exploration d'une matrice creuse avec le package Matrix (slotNames), puis écriture et validation d'une fonction coef_asym qui calcule le coefficient d'asymétrie. Cette fonction est comparée à un calcul à la main (c(1, 1, 4)), testée avec des valeurs manquantes, validée contre skewness() du package e1071 (sur cars$speed), vérifiée sur un grand échantillon normal (rnorm, résultat proche de 0), testée sur des entrées inadéquates (matrice, data frame, vecteur de caractères), puis soumise à des tests automatisés avec testthat (test_file).
 
-- Semaine 12 : un script R (Exercice semaine 10.R) qui porte sur la performance et la programmation avancée : comparaison de la vitesse de trois façons d'additionner deux vecteurs (calcul vectoriel, boucle, mapply) avec bench::mark, suivi des copies en mémoire (tracemem) lors de la construction d'une matrice par ajouts successifs (rbind), d'une matrice préallouée et d'un data frame, création de variables à partir de noms de caractères (assign, attach), ajustement de modèles linéaires sur toutes les variables de mtcars avec trois approches (as.formula, parse et eval, indexation directe), fonction qui récupère le nom de ses arguments (deparse, substitute), puis appel d'une fonction à partir de son nom (get, do.call, call et eval, parse et eval).
+- Semaine 12 : un script R (Exercice semaine 12.R) qui porte sur la performance et la programmation avancée : comparaison de la vitesse de trois façons d'additionner deux vecteurs (calcul vectoriel, boucle, mapply) avec bench::mark, suivi des copies en mémoire (tracemem) lors de la construction d'une matrice par ajouts successifs (rbind), d'une matrice préallouée et d'un data frame, création de variables à partir de noms de caractères (assign, attach), ajustement de modèles linéaires sur toutes les variables de mtcars avec trois approches (as.formula, parse et eval, indexation directe), fonction qui récupère le nom de ses arguments (deparse, substitute), puis appel d'une fonction à partir de son nom (get, do.call, call et eval, parse et eval).
 
 
 Outils:
@@ -36,15 +36,15 @@ Semaine 3 : R de base uniquement (matrices, lois de probabilité, rnorm, rt, cor
 
 Semaine 4 : dplyr et tidyr (mutate, case_when, group_by, summarise, select, filter).
 
-Semaine 5 : graphiques en R de base (plot, hist, boxplot, layout, smoothScatter), ggplot2 (facet_grid, coord_quickmap) et lattice (xyplot).
-
-Semaine 6 : R de base pour la programmation (if/switch, boucles, apply, sapply, lapply, aggregate, fonctions personnalisées).
+Semaine 6 : graphiques en R de base (plot, hist, boxplot, layout, smoothScatter), ggplot2 (facet_grid, coord_quickmap) et lattice (xyplot).
 
 Semaine 7 : Quarto, avec readr, dplyr, ggplot2 et knitr. Le rendu est un HTML autonome (embed-resources) avec table des matières, code repliable, renvois croisés et code R en ligne.
 
-Semaine 8 : classes S3, Matrix (matrices creuses), e1071 (skewness) et testthat (tests automatisés).
+Semaine 8 : R de base pour la programmation (if/switch, boucles, apply, sapply, lapply, aggregate, fonctions personnalisées).
 
-Semaine 9 : bench (mark), tracemem (copies en mémoire), ainsi que assign, get, do.call, parse, eval et substitute pour la programmation avancée.
+Semaine 9 et 10 : classes S3, Matrix (matrices creuses), e1071 (skewness) et testthat (tests automatisés).
+
+Semaine 11 et 12 : bench (mark), tracemem (copies en mémoire), ainsi que assign, get, do.call, parse, eval et substitute pour la programmation avancée.
 
 Validation ou vérification:
 
@@ -58,7 +58,7 @@ Ce que cette réalisation démontre: Cette réalisation démontre ma progression
 
 - Programmation : je sais écrire des fonctions, utiliser les structures conditionnelles et les boucles, comparer une boucle à une version vectorielle (apply, sapply, lapply), et créer une classe S3 avec ses méthodes.
 
--Fiabilité du code : je compare mes résultats à une version de référence (sd(), aggregate(), skewness(), identical(), all.equal()), je teste mes fonctions sur des cas limites (valeurs manquantes, entrées inadéquates) et j'utilise des tests automatisés (stopifnot(), testthat).
+- Fiabilité du code : je compare mes résultats à une version de référence (sd(), aggregate(), skewness(), identical(), all.equal()), je teste mes fonctions sur des cas limites (valeurs manquantes, entrées inadéquates) et j'utilise des tests automatisés (stopifnot(), testthat).
 
 - Performance : je sais mesurer et comparer l'efficacité de différentes approches (bench::mark, tracemem), et je comprends pourquoi la préallocation et le calcul vectoriel sont plus efficaces.
 
@@ -66,11 +66,11 @@ Ce que cette réalisation démontre: Cette réalisation démontre ma progression
 
 Limite ou amélioration possible: 
 
-.Exercices incomplets : Plusieurs exercices n'ont pas été terminé.
+- Exercices incomplets : Plusieurs exercices n'ont pas été terminés.
 
-.Erreurs fréquentes avant de trouver la cause : mes codes ont souvent produit des erreurs, notamment avec les valeurs manquantes (NA) et les parenthèses dans le calcul de l'écart-type (semaine 3). Je dois mieux tester mes codes par petites étapes.
+- Erreurs fréquentes avant de trouver la cause : mes codes ont souvent produit des erreurs, notamment avec les valeurs manquantes (NA) et les parenthèses dans le calcul de l'écart-type (semaine 3). Je dois mieux tester mes codes par petites étapes.
 
-.Prise en main de Quarto : en semaine 7, c'était ma première utilisation de Quarto et la logique du .qmd m'a demandé un temps d'adaptation. Il reste aussi à vérifier le rendu depuis une session propre et depuis une copie du dossier.
+- Prise en main de Quarto : en semaine 7, c'était ma première utilisation de Quarto et la logique du .qmd m'a demandé un temps d'adaptation. Il reste aussi à vérifier le rendu depuis une session propre et depuis une copie du dossier.
 
 
 Trace source dans le portfolio: portfolio-stt4230-jpyer1/semaines
@@ -79,7 +79,7 @@ Lien public, seulement si autorisé: Aucun (dépôt privé).
 
 ## Réalisation 2: projet d'analyse statistique
 
-Contexte: Projet d'analyse statistique réalisé en équipe de trois, intitulé « Impact de l'utilisation de l'intelligence artificielle sur les performances académiques » (rapport daté du 9 décembre 2026). L'étude porte sur 357 étudiants de l'Université de Manizales (Colombie), à partir d'un jeu de données public de Mendeley Data. Elle visait trois objectifs : déterminer les facteurs associés au GPA, comparer le GPA selon la fréquence d'utilisation de l'IA et prédire le GPA d'un nouvel étudiant. J'ai réalisé l'analyse statistique du document. J'ai également fais la section discussion et conclusion en mentionnant également les reférences utilisées dans le document.
+Contexte: Projet d'analyse statistique réalisé en équipe de trois, intitulé « Impact de l'utilisation de l'intelligence artificielle sur les performances académiques » (rapport daté du 9 décembre 2026). L'étude porte sur 357 étudiants de l'Université de Manizales (Colombie), à partir d'un jeu de données public de Mendeley Data. Elle visait trois objectifs : déterminer les facteurs associés au GPA, comparer le GPA selon la fréquence d'utilisation de l'IA et prédire le GPA d'un nouvel étudiant. J'ai réalisé l'analyse statistique du document. J'ai également fait la section discussion et conclusion en mentionnant également les références utilisées dans le document.
 
 
 Production: Un rapport HTML complet qui comprend :
@@ -93,35 +93,35 @@ un tableau synthèse de tous les tests;
 
 - Une régression linéaire multiple avec sélection de variables, diagnostics et prédiction pour deux profils d'étudiants.
 
-![Distribution du GPA cumulatif des 357 étudiants (moyenne = 3,92 ; médiane = 3,90).](images/Repartition GPA.png){#fig-distribution-gpa fig-alt="Histogramme du GPA cumulatif de 357 étudiants, de 3,0 à 4,8. La plupart des valeurs se situent entre 3,5 et 4,4. La moyenne (3,92) et la médiane (3,90) sont presque superposées." width=80%}
+![Distribution du GPA cumulatif des 357 étudiants (moyenne = 3,92 ; médiane = 3,90).](images/Repartition GPA.png){#fig-distribution-gpa fig-alt="Histogramme du GPA cumulatif de 357 étudiants, de 3,0 à 4,8. La plupart des valeurs se situent entre 3,5 et 4,4. La moyenne (3,92) et la médiane (3,90) sont presque superposées." width=80%}. 
+
+Le GPA des 357 étudiants est centré autour de 3,9 sur 5. La moyenne et la médiane sont presque identiques, ce qui indique une distribution assez symétrique.
 
 ![GPA cumulatif selon la fréquence d'utilisation de l'IA.](images/Fréquence d'utilisation de l'ia et GPA.png){#fig-gpa-frequence-ia fig-alt="Boîtes à moustaches du GPA pour cinq fréquences d'usage de l'IA : jamais (n = 2), rarement (n = 28), occasionnellement (n = 109), presque toujours (n = 159) et toujours (n = 59). Le groupe presque toujours a la médiane la plus élevée, à 4,0 ; les autres groupes ont une médiane autour de 3,9." width=100%}
-
+Les étudiants qui utilisent l'IA « presque toujours » (n = 159) ont le GPA le plus élevé. Sur le graphique, la ligne pleine est la médiane et la ligne pointillée est la moyenne. Le groupe « jamais » compte seulement 2 étudiants et ne permet aucune conclusion. L'association observée n'indique pas que l'IA cause de meilleures notes : le test de Tukey ne distingue de façon significative que « presque toujours » et « occasionnellement ».
 
 Outils: R et un rapport HTML interactif avec des packages tidyverse, here, knitr, lmtest, car, plotly, broom et kableExtra. Les méthodes statistiques utilisées sont l'ANOVA à un et à deux facteurs, Kruskal-Wallis, Tukey, le t de Welch, la corrélation de Spearman, le khi-deux avec simulation Monte-Carlo et la régression linéaire multiple (sélection Backward et Stepwise par AIC).
 
 Validation ou vérification:
 
-.La condition de normalité de l'ANOVA n'était pas respectée (Shapiro-Wilk, p = 0,035). J'ai donc confirmé le résultat avec Kruskal-Wallis (p = 0,0064).
+- La condition de normalité de l'ANOVA n'était pas respectée (Shapiro-Wilk, p = 0,035). J'ai donc confirmé le résultat avec Kruskal-Wallis (p = 0,0064).
 
-.Pour la régression, j'ai vérifié la multicolinéarité (GVIF), l'homoscédasticité (Breusch-Pagan), la normalité des résidus (Shapiro-Wilk) et l'autocorrélation (Durbin-Watson).
+- Pour la régression, j'ai vérifié la multicolinéarité (GVIF), l'homoscédasticité (Breusch-Pagan), la normalité des résidus (Shapiro-Wilk) et l'autocorrélation (Durbin-Watson).
 
-.Les deux méthodes de sélection ont retenu les mêmes six variables.
+- Les deux méthodes de sélection ont retenu les mêmes six variables.
 
-.Le modèle final a été comparé au modèle complet par l'AIC (192,42 contre 209,48), le BIC (320,39 contre 395,62) et un test F sur modèles emboîtés (p = 0,719).
+-Le modèle final a été comparé au modèle complet par l'AIC (192,42 contre 209,48), le BIC (320,39 contre 395,62) et un test F sur modèles emboîtés (p = 0,719).
 
-.Les tests globaux par variable (ANOVA de type II) ont complété la lecture du tableau des coefficients.
+- Les tests globaux par variable (ANOVA de type II) ont complété la lecture du tableau des coefficients.
 
 Ce que cette réalisation démontre: Je sais mener une analyse statistique complète, de l'exploration des données jusqu'à la prédiction. Je choisis les méthodes selon les conditions d'application, je vérifie la robustesse des résultats avec une seconde méthode et j'interprète avec prudence. Le rapport distingue clairement association et causalité, signale que la relation entre l'IA et le GPA n'est pas monotone (« Almost always » > « Always ») et rappelle qu'un résultat significatif n'est pas forcément important en pratique.
 
 Limite ou amélioration possible: Le devis est observationnel et les données sont auto-déclarées. L'échantillon vient d'une seule université et plusieurs catégories ont de très petits effectifs (« Never » pour l'IA : n = 2). Le R² ajusté n'est que de 16,5 %, soit un pouvoir explicatif limité, et la prédiction est peu précise (intervalles d'environ 1,2 point de large). Il n'y a pas de correction pour les tests multiples, et le modèle n'a pas été validé sur un échantillon indépendant. Parmi les améliorations possibles : un échantillon plus large, des mesures objectives de l'usage de l'IA, un devis longitudinal et des méthodes de sélection plus robustes comme LASSO.
 
-Trace source dans le projet ou le module:
+Trace source dans le projet ou le module:Semaine 6 : projet-stt-4230-6230-a2026-equipe-02/rapport.html
 
-Lien public, seulement si autorisé:
+Lien public, seulement si autorisé: Dépôt privé.
 
 ## Justification technique courte
 
-Expliquer un choix technique important: structure du dépôt, validation, dépendances, rendu Quarto, visualisation, fonction, test ou publication GitHub Pages.
-
-Pour STT-6230, ajouter une dimension plus avancée: comparaison d’approches, validation supplémentaire, analyse de performance, limite méthodologique ou justification d’architecture.
+Un choix technique important a été de valider le résultat de l'ANOVA avec une seconde méthode plutôt que de me fier à un seul test. L'ANOVA sur le GPA selon la fréquence d'utilisation de l'IA était significative (p = 0,0038), mais le test de Shapiro-Wilk a rejeté la normalité des résidus (p = 0,035), ce qui fragilise une condition d'application de la méthode. J'ai donc ajouté un test de Kruskal-Wallis, qui compare les rangs et ne suppose pas la normalité. Il a mené à la même conclusion (p = 0,0064). Ce croisement m'a permis de conclure à une association entre l'usage de l'IA et le GPA sans dépendre d'une condition imparfaite. J'ai toutefois interprété les comparaisons de Tukey avec prudence, puisqu'elles reposent sur les mêmes conditions que l'ANOVA.
