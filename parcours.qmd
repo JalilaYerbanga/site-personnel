@@ -13,8 +13,24 @@ J'effectue un baccalauréat intégré en économie et mathématiques, parce que 
 - Quarto
 - Git et GitHub
 - Visualisation de données
+- Esprit d’équipe
+- Assimilation rapide
+- Grande capacité d’analyse, de synthèse et de gestion des priorités
+- Bonne gestion du stress
+- Travail sous pression
+- Python
+- SQL/PL
+- Analyse et prévisons économiques
 
 ## Expériences ou formations
 
 Assistante-analyste (emploi étudiant et stage)
-Ministère de l’Agriculture, des Pêcheries et de l’Alimentation. 
+Ministère de l’Agriculture, des Pêcheries et de l’Alimentation. Mon rôle consiste à :
+
+- Réception et traitement des réclamations et des demandes reçues.
+- Ouverture et traitement des dossiers.
+- Vérification des renseignements et des documents fournis.
+- Vérification de l’admissibilité des dossiers selon les critères établis.
+- Communication avec les demandeurs afin d’obtenir les informations ou documents manquants.
+- Préparation et traitement des avis relatifs aux dossiers.
+- Assurer le suivi administratif des dossiers jusqu’à leur traitement.

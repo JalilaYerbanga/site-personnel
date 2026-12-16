@@ -37,3 +37,10 @@ Quarto copie le fichier .nojekyll dans docs/ lors du rendu. Avec cette méthode,
 Mercredi 16 décembre 2026 à 23 h 55, selon les consignes du cours. Indiquez dans ce README les liens du site et du dépôt source, le commit à évaluer et les emplacements des deux réalisations. Ajoutez le lien du site dans votre portfolio et indiquez la trace reprise. Déclarez les usages significatifs de l'IA conformément à la page du cours.
 
 Consignes : https://aureliennicosiaulaval.github.io/programmation-pour-la-science-des-donnees/site-personnel.html
+
+Liens importants
+
+L'adresse du site: <https://jalilayerbanga.github.io/site-personnel/>
+Dépôt source: <https://github.com/JalilaYerbanga/site-personnel>
+Réalisation 1: <https://github.com/STT-4230-6230/portfolio-stt4230-jpyer1>
+Réalisation 2: <https://github.com/STT-4230-6230/projet-stt4230-6230-a2026-equipe-02>
