@@ -42,6 +42,14 @@ Liens importants
 
 - L'adresse du site: <https://jalilayerbanga.github.io/site-personnel/>
 - Dépôt source: <https://github.com/JalilaYerbanga/site-personnel>
-- Réalisation 1: <https://github.com/STT-4230-6230/portfolio-stt4230-jpyer1>
-- Réalisation 2: <https://github.com/STT-4230-6230/projet-stt4230-6230-a2026-equipe-02>
+- Réalisation 1: <https://jalilayerbanga.github.io/site-personnel/realisations.html#réalisation-1-trace-du-portfolio>
+- Réalisation 2: <https://jalilayerbanga.github.io/site-personnel/realisations.html#réalisation-2-projet-danalyse-statistique>
 - Commit final: <https://github.com/JalilaYerbanga/site-personnel/commit/ffc08cba5c0438f8dcdcbd9f28671e668a5638db>
+- Déclaration de l'IA: <https://jalilayerbanga.github.io/site-personnel/declaration-ia.html>
+
+
+
+
+
+
+
