@@ -5,7 +5,7 @@ embed-resources: true
 
 ## Parcours
 
-J'effectue un baccalauréat intégré en économie et mathématiques, parce que je suis passionnée par l'analyse de données qu'elles soient économiques ou d'autre nature. L'utilisation des outils statistiques ou mathématiques pour comprendre, influencer ou prévoir un comportement me fascine. C’est dans cette voie que j’aimerais orienter mes études à la maîtrise.
+J'effectue un baccalauréat intégré en économie et mathématiques, parce que je suis passionnée par l'analyse de données qu'elles soient économiques ou d'autre nature. L'utilisation des outils statistiques ou mathématiques pour comprendre, influencer ou prévoir un comportement me fascine. C’est dans cette voie que j’aimerai orienter mes études à la maîtrise.
 
 ## Compétences
 
